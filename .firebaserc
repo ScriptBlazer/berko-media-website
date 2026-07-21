@@ -1,5 +1,7 @@
 {
   "projects": {
-    "default": "berko-media-temp"
-  }
+    "default": "berko-media"
+  },
+  "targets": {},
+  "etags": {}
 }
