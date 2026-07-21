@@ -1,0 +1,32 @@
+{
+  "": {
+    "landscape": [
+      {
+        "title": "Global Trips",
+        "video": "https://sam-animation-bucket.s3.eu-north-1.amazonaws.com/Animation+vids/client+videos/Plan+it+Rite/PIR+Global+trips+Final.mp4",
+        "thumbnail": "/images/thumbnails/Plan it Rite/PIR Global trips Final.jpg",
+        "type": "video"
+      }
+    ],
+    "portrait": [
+      {
+        "title": "Peru",
+        "video": "https://sam-animation-bucket.s3.eu-north-1.amazonaws.com/Animation+vids/client+videos/Plan+it+Rite/PiR+Peru.mp4",
+        "thumbnail": "/images/thumbnails/Plan it Rite/PiR Peru.jpg",
+        "type": "video"
+        },
+        {
+        "title": "Africa",
+        "video": "https://sam-animation-bucket.s3.eu-north-1.amazonaws.com/Animation+vids/client+videos/Plan+it+Rite/PiR+Africa+V2.mp4",
+        "thumbnail": "/images/thumbnails/Plan it Rite/PiR Africa V2.jpg",
+        "type": "video"
+        },
+        {
+        "title": "Morocco",
+        "video": "https://sam-animation-bucket.s3.eu-north-1.amazonaws.com/Animation+vids/client+videos/Plan+it+Rite/PiR+Morocco.mp4",
+        "thumbnail": "/images/thumbnails/Plan it Rite/PiR Morocco.jpg",
+        "type": "video"
+      }
+    ]
+  }
+} 
